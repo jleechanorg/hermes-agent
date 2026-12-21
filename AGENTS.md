@@ -1,5 +1,7 @@
 # Hermes Agent - Development Guide
 
+- **Startup file cap & symlinks:** Keep `AGENTS.md` **<=200 lines and <24,000 bytes** (extract detail into `.claude/skills/<name>/SKILL.md`). Keep `CLAUDE.md` and `GEMINI.md` directly symlinked to `AGENTS.md`; edit `AGENTS.md` only.
+
 For AI coding assistants and developers working on hermes-agent. This root file is a hub: what
 applies everywhere, then a routing table. Each area's `AGENTS.md` loads automatically when you work
 in that directory; read it before editing there. `python scripts/check` caps this file at 12k chars
